@@ -1,4 +1,0 @@
-interface:
-  display_name: "Continuous Testing Loop"
-  short_description: "Run persistent, evidence-driven exploratory testing"
-  default_prompt: "Use $run-continuous-testing to continuously test this application, preserve evidence and state across rounds, and continue until I stop it."

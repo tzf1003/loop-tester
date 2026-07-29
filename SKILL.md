@@ -1,9 +1,9 @@
 ---
-name: run-continuous-testing
+name: loop-tester
 description: Run a persistent, multi-round, resumable, evidence-driven manual and exploratory testing campaign across user interfaces, APIs, CLIs, and services. Use only when the user explicitly asks for an indefinite or repeatedly continuing autonomous campaign, such as loop testing, long-running QA, "keep testing until I stop you", "持续测试", "无限循环测试", "长期自主测试", or resumption of an existing `.testing-loop` campaign. Do not use for a single bounded test pass, ordinary regression run, one-off debugging, CI test watching, or a finite checklist.
 ---
 
-# Run Continuous Testing
+# Loop Tester
 
 Treat testing as a resumable campaign, not a finite checklist. Repeatedly choose the
 highest-information risk, perform real operations, verify outcomes through independent

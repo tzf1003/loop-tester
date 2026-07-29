@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loop Tester"
+  short_description: "Run persistent, evidence-driven testing loops"
+  default_prompt: "Use $loop-tester to continuously test this application, preserve evidence and state across rounds, and continue until I stop it."
