@@ -1,0 +1,4 @@
+interface:
+  display_name: "持续自主测试 Loop"
+  short_description: "持续执行递进式探索、异常、稳定性和回归测试并维护完整证据"
+  default_prompt: "Use $run-continuous-testing to start a persistent autonomous testing loop for the current application."
